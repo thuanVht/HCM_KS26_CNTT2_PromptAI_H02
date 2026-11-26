@@ -76,9 +76,8 @@ Kiểm tra lại: bé 4 tuổi miễn phí nên không tính vào số người 
 Với kết quả này, trạm sau sẽ tính được đền bù là 100.000 × 3 khách × 2 lần = 600.000 đồng. Mức này vượt 500.000 đồng nên cần Giám đốc phòng khám duyệt trước khi gửi khách.
 
 
-```
-
 **Link trò chuyện:** https://claude.ai/share/742df287-c6b2-4021-8866-a41dd4427b54
+```
 
 ### b) Kiểm tra kết quả AI
 
